@@ -1,0 +1,9 @@
+# Duplicate extracted source code (already included in repo-main.zip)
+Java/Spring Boot/Somnath Musib - Spring Boot in Practice-Manning Publications (2022)/repo-main/
+
+# Java / Maven build outputs
+Java/**/target/
+
+# .NET build outputs in cookbook exercises
+C#/CSharpCookBook/**/bin/
+C#/CSharpCookBook/**/obj/
