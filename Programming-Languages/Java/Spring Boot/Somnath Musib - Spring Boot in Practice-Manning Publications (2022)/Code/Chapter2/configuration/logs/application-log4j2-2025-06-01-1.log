@@ -1,0 +1,90 @@
+2025-05-26 19:28:06.374 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Starting ConfigurationApplication using Java 21.0.7 with PID 13928 (D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration\target\classes started by HoangHiep in D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration)
+2025-05-26 19:28:06.386 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-05-26 19:28:07.408 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:28:07.417 [ INFO] [           main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2025-05-26 19:28:07.418 [ INFO] [           main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-05-26 19:28:07.461 [ INFO] [           main] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2025-05-26 19:28:07.927 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:28:07.956 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Started ConfigurationApplication in 2.124 seconds (process running for 3.907)
+2025-05-26 19:28:07.959 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner started...
+2025-05-26 19:28:07.959 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner no 2 started...
+2025-05-26 19:28:07.960 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : MyCommandLineRunner executed as a Spring Component No 4
+2025-05-26 19:28:07.960 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : MyCommandLineRunner executed as a Spring Component No 3
+2025-05-26 19:28:07.963 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : DbConfiguration: Username: sa, Password: p@sswOrd
+2025-05-26 19:28:07.964 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : RedisConfig: Username: sa, Password: p@sswOrd
+2025-05-26 19:42:59.648 [ INFO] [kground-preinit] o.h.v.i.u.Version                        : HV000001: Hibernate Validator 8.0.2.Final
+2025-05-26 19:42:59.711 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Starting ConfigurationApplication using Java 21.0.7 with PID 11372 (D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration\target\classes started by HoangHiep in D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration)
+2025-05-26 19:42:59.718 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-05-26 19:43:01.102 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:43:01.104 [ INFO] [           main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2025-05-26 19:43:01.105 [ INFO] [           main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-05-26 19:43:01.154 [ INFO] [           main] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2025-05-26 19:43:01.587 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:43:01.614 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Started ConfigurationApplication in 2.437 seconds (process running for 4.154)
+2025-05-26 19:43:01.618 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner started...
+2025-05-26 19:43:01.618 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner no 2 started...
+2025-05-26 19:43:01.667 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : A course should have a minimum of 1 rating
+2025-05-26 19:43:01.667 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : MyCommandLineRunner executed as a Spring Component No 3
+2025-05-26 19:43:01.667 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : MyCommandLineRunner executed as a Spring Component No 4
+2025-05-26 19:43:01.670 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : DbConfiguration: Username: sa, Password: p@sswOrd
+2025-05-26 19:43:01.670 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : RedisConfig: Username: sa, Password: p@sswOrd
+2025-05-26 19:54:16.073 [ INFO] [kground-preinit] o.h.v.i.u.Version                        : HV000001: Hibernate Validator 8.0.2.Final
+2025-05-26 19:54:16.138 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Starting ConfigurationApplication using Java 21.0.7 with PID 22796 (D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration\target\classes started by HoangHiep in D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration)
+2025-05-26 19:54:16.144 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-05-26 19:54:17.141 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:54:17.143 [ INFO] [           main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2025-05-26 19:54:17.143 [ INFO] [           main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-05-26 19:54:17.184 [ INFO] [           main] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2025-05-26 19:54:17.563 [ INFO] [           main] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-9090"]
+2025-05-26 19:54:17.588 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Started ConfigurationApplication in 2.012 seconds (process running for 3.543)
+2025-05-26 19:54:17.591 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner started...
+2025-05-26 19:54:17.591 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner no 2 started...
+2025-05-26 19:54:17.645 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : A course should have a minimum of 1 rating
+2025-05-26 19:54:17.645 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : MyCommandLineRunner executed as a Spring Component No 3
+2025-05-26 19:54:17.669 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user1 does not adhere to the password policy
+2025-05-26 19:54:17.671 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-26 19:54:17.672 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user2 adheres to the password policy
+2025-05-26 19:54:17.673 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user3 violates maximum repetitive rule
+2025-05-26 19:54:17.673 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-26 19:54:17.674 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user4 violates special character rule
+2025-05-26 19:54:17.674 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-26 19:54:17.675 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : DbConfiguration: Username: sa, Password: p@sswOrd
+2025-05-26 19:54:17.676 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : RedisConfig: Username: sa, Password: p@sswOrd
+2025-05-27 19:33:01.364 [ INFO] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.configuration.configuration.ConfigurationApplicationTests]: ConfigurationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-05-27 19:33:02.407 [ INFO] [kground-preinit] o.h.v.i.u.Version                        : HV000001: Hibernate Validator 8.0.2.Final
+2025-05-27 19:33:02.481 [ INFO] [           main] c.e.c.c.ConfigurationApplicationTests    : Starting ConfigurationApplicationTests using Java 21.0.7 with PID 5488 (started by HoangHiep in D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration)
+2025-05-27 19:33:02.488 [ INFO] [           main] c.e.c.c.ConfigurationApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-05-27 19:33:03.692 [ INFO] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-05-27 19:33:03.731 [ INFO] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 0 JPA repository interfaces.
+2025-05-27 19:33:04.593 [ INFO] [           main] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2025-05-27 19:33:04.934 [ INFO] [           main] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:sbipdb user=SA
+2025-05-27 19:33:04.938 [ INFO] [           main] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2025-05-27 19:33:05.024 [ INFO] [           main] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-27 19:33:05.139 [ INFO] [           main] o.h.Version                              : HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-05-27 19:33:05.220 [ INFO] [           main] o.h.c.i.RegionFactoryInitiator           : HHH000026: Second-level cache disabled
+2025-05-27 19:33:05.687 [ INFO] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-05-27 19:33:05.806 [ INFO] [           main] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-05-27 19:33:06.559 [ INFO] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-27 19:33:06.564 [ INFO] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-05-27 19:33:07.515 [ INFO] [           main] c.e.c.c.ConfigurationApplicationTests    : Started ConfigurationApplicationTests in 5.477 seconds (process running for 8.91)
+2025-05-27 19:33:07.521 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner started...
+2025-05-27 19:33:07.522 [ INFO] [           main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner no 2 started...
+2025-05-27 19:33:07.722 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : A course should have a minimum of 1 rating
+2025-05-27 19:33:07.722 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo1         : MyCommandLineRunner executed as a Spring Component No 3
+2025-05-27 19:33:07.799 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user1 does not adhere to the password policy
+2025-05-27 19:33:07.806 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-27 19:33:07.807 [ INFO] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user2 adheres to the password policy
+2025-05-27 19:33:07.810 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user3 violates maximum repetitive rule
+2025-05-27 19:33:07.812 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-27 19:33:07.814 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Password for user4 violates special character rule
+2025-05-27 19:33:07.816 [ERROR] [           main] c.e.c.c.c.MyCommandLineRunnerNo2         : Violation details: [Password does not adhere to the specified rule].
+2025-05-27 19:33:08.797 [ INFO] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-05-27 19:33:08.799 [ INFO] [ionShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2025-05-27 19:33:08.803 [ INFO] [ionShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.

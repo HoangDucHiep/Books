@@ -1,0 +1,17 @@
+2025-05-26T19:15:50.389+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : Starting ConfigurationApplication using Java 21.0.7 with PID 13168 (D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration\target\classes started by HoangHiep in D:\Books\Spring Boot\Somnath Musib - Spring Boot in Practice-Manning Publications (2022)\Code\Chapter2\configuration)
+2025-05-26T19:15:50.392+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T19:15:51.556+07:00  INFO 13168 --- [configuration] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-05-26T19:15:51.619+07:00  INFO 13168 --- [configuration] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T19:15:51.619+07:00  INFO 13168 --- [configuration] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-05-26T19:15:51.665+07:00  INFO 13168 --- [configuration] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T19:15:51.665+07:00  INFO 13168 --- [configuration] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1208 ms
+2025-05-26T19:15:52.128+07:00  INFO 13168 --- [configuration] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-05-26T19:15:52.138+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : Started ConfigurationApplication in 2.528 seconds (process running for 3.852)
+2025-05-26T19:15:52.144+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner started...
+2025-05-26T19:15:52.145+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : Course Tracker CommandLineRunner no 2 started...
+2025-05-26T19:15:52.145+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.c.MyCommandLineRunnerNo1         : MyCommandLineRunner executed as a Spring Component No 3
+2025-05-26T19:15:52.145+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.c.MyCommandLineRunnerNo2         : MyCommandLineRunner executed as a Spring Component No 4
+2025-05-26T19:15:52.147+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : DbConfiguration: Username: sa, Password: p@sswOrd
+2025-05-26T19:15:52.149+07:00  INFO 13168 --- [configuration] [main] c.e.c.c.ConfigurationApplication         : RedisConfig: Username: sa, Password: p@sswOrd
+2025-05-26T19:16:03.008+07:00  INFO 13168 --- [configuration] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-26T19:16:03.018+07:00  INFO 13168 --- [configuration] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
