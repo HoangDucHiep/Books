@@ -1,9 +1,12 @@
 # Duplicate extracted source code (already included in repo-main.zip)
-Java/Spring Boot/Somnath Musib - Spring Boot in Practice-Manning Publications (2022)/repo-main/
+Programming-Languages/Java/Spring Boot/Somnath Musib - Spring Boot in Practice-Manning Publications (2022)/repo-main/
 
 # Java / Maven build outputs
-Java/**/target/
+Programming-Languages/Java/**/target/
 
 # .NET build outputs in cookbook exercises
-C#/CSharpCookBook/**/bin/
-C#/CSharpCookBook/**/obj/
+Programming-Languages/CSharp-DotNet/CSharpCookBook/**/bin/
+Programming-Languages/CSharp-DotNet/CSharpCookBook/**/obj/
+
+# Browser extension installers
+*.crx

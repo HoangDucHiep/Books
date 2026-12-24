@@ -1,1 +1,2 @@
-temp/temp_epub/Security[[:space:]]Engineering,[[:space:]]3rd[[:space:]]Edition-9781119642787.epub filter=lfs diff=lfs merge=lfs -text
+*.epub filter=lfs diff=lfs merge=lfs -text
+Software-Architecture/System-Design/Bytebytego_Big_Archive_System_Design_2025.pdf filter=lfs diff=lfs merge=lfs -text
